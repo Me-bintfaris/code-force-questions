@@ -1,0 +1,13 @@
+t=input()
+x=[]
+for i in range(t):
+    b=raw_input()
+    a=b[0]+b[1]
+    j=3
+    while j<len(b):
+        a+=b[j]
+        j+=2
+    x.append(a)
+for i in x:
+    print i
+        
