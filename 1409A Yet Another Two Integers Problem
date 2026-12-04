@@ -1,0 +1,13 @@
+t=input()
+x=[]
+for i in range(t):
+    y=map(int,raw_input().split())
+    s=abs(y[1]-y[0])
+    if s%10==0:
+        x.append(s/10)
+    else:
+        x.append((s/10)+1)
+for i in x:
+    print i
+        
+    
