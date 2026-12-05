@@ -1,0 +1,16 @@
+t=input()
+x=[]
+for i in range(t):
+    s=str(input())
+    y=len(s)-s.count("0")
+    x.append(y)
+    r=[]
+    for i in range(len(s)):
+        if s[i]!="0":
+            r.append(int(s[i]+("0"*(len(s)-(i+1)))))
+    x.append(r)
+for i in range(len(x)):
+    if i%2==0:
+        print(x[i])
+    else:
+        print(" ".join(map(str, x[i])))
