@@ -1,0 +1,8 @@
+x=map(int,raw_input().split())
+j=max(x)
+x.remove(j)
+s=[]
+s.append(x[0]+x[1]-j)
+s.append(x[0]+x[2]-j)
+s.append(x[2]+x[1]-j)
+print " ".join(map(str, s))
