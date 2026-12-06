@@ -1,0 +1,11 @@
+c,x=map(int,raw_input().split())
+r=240-x
+i=0
+n=0 
+while i<c:
+    n+=5*(i+1)
+    if n>r:
+        break
+    i+=1
+print i
+    
