@@ -1,0 +1,12 @@
+t=input()
+x=[]
+y=[1,3,6,10]
+for i in range(t):
+    s=raw_input()
+    if int(s[0])>=2:
+         n=10*(int(s[0])-1)+y[len(s)-1]
+    else:
+         n=y[len(s)-1]
+    x.append(n)
+for i in x:
+    print i
