@@ -1,0 +1,6 @@
+x=map(int,raw_input().split())
+s=raw_input()
+n=0
+for i in range(len(s)):
+    n+=x[int(s[i])-1]
+print n
