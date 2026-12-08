@@ -1,0 +1,9 @@
+t=input()
+x=[]
+for i in range(t):
+    n=input()
+    s=map(int,raw_input().split())
+    y=sum(s)
+    x.append(-y)
+for i in x:
+    print i
