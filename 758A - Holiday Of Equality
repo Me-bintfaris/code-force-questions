@@ -1,0 +1,4 @@
+n=input()
+x=map(int,raw_input().split())
+y=n*max(x)-(sum(x))
+print y
