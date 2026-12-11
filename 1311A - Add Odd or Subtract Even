@@ -1,0 +1,20 @@
+t=input()
+x=[]
+for i in range(t):
+    a,b=map(int,raw_input().split())
+    if a<b:
+        y=b-a
+        if y%2!=0:
+            x.append(1)
+        else:
+            x.append(2)
+    elif a>b:
+        y=a-b
+        if y%2==0:
+            x.append(1)
+        else:
+            x.append(2)
+    else:
+        x.append(0)
+for i in x:
+    print(i)
