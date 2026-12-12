@@ -1,0 +1,8 @@
+t=input()
+x=[]
+for i in range(t):
+    n=input()
+    y=map(int,raw_input().split())
+    x.append(max(y)-min(y))
+for i in x:
+    print i
