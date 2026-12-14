@@ -1,0 +1,11 @@
+n=input()
+print n//2
+x=[]
+if n%2==0:
+    for i in range(n/2):
+        x.append(2)
+else:
+    for i in range((n//2)-1):
+        x.append(2)
+    x.append(3)
+print " ".join(str(item) for item in x)
