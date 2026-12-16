@@ -1,0 +1,10 @@
+y,w=map(int,raw_input().split())
+x=(6-max(y,w))+1
+if x%6==0:
+    print("1/1")
+elif x%3==0:
+    print(str(x/3)+"/2")
+elif x%2==0:
+    print(str(x/2)+"/3")
+else:
+    print(str(x)+"/6")
