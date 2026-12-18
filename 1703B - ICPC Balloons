@@ -1,0 +1,10 @@
+t=input()
+x=[]
+for i in range(t):
+    n=input()
+    y=raw_input()
+    v=len(set(y))
+    p=(v*2)+len(y)-v
+    x.append(p)
+for i in x:
+    print i
