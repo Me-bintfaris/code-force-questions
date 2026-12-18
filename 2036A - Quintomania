@@ -1,0 +1,14 @@
+t=input()
+x=[]
+for i in range(t):
+    n=input()
+    y=map(int,raw_input().split())
+    for i in range(n-1):
+        if abs(y[i]-y[i+1])==5 or abs(y[i]-y[i+1])==7:
+            s="YES"
+        else:
+            s="NO"
+            break
+    x.append(s)
+for i in x:
+    print i
