@@ -1,0 +1,13 @@
+t=input()
+x=[]
+for i in range(t):
+    y=map(int,raw_input().split())
+    a=[]
+    for i in y:
+        s=max(y)-i
+        if s!=0 or y.count(max(y))!=1:
+            s+=1
+        a.append(s)
+    x.append(a)
+for i in x:
+    print (" ".join(map(str,i)))
