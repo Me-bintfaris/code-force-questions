@@ -1,0 +1,18 @@
+t=input()
+x=[]
+for i in range(t):
+    n=input()
+    y=map(int,raw_input().split())
+    ce=0
+    coo=0
+    for i in range(n):
+       if y[i]%2==0:
+           ce+=1
+       else:
+           coo+=1
+    if coo % 2 == 1 or (ce > 0 and coo > 0):
+       x.append("YES")
+    else:
+       x.append("NO")
+for i in x:
+       print i
