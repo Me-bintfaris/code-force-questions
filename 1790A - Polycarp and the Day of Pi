@@ -1,0 +1,14 @@
+t=input()
+x=[]
+for i in range(t):
+    n=raw_input()
+    s="314159265358979323846264338327"
+    count=0
+    for i in range(len(n)):
+        if n[i]==s[i]:
+            count+=1
+        else:
+            break
+    x.append(count)
+for i in x:
+    print i
