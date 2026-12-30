@@ -1,0 +1,13 @@
+t=input()
+f=[]
+for i in range(t):
+    n,x=map(int,raw_input().split())
+    y=map(int,raw_input().split())
+    r=2*(x-y[n-1])
+    z=[y[0],r]
+    for i in range(n-1):
+        z.append(y[i+1]-y[i])
+    f.append(max(z))
+for i in f:
+    print i
+    
