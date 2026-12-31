@@ -1,0 +1,12 @@
+t=input()
+x=[]
+for i in range(t):
+    y=raw_input()
+    if y=="abc":
+        x.append("YES")
+    elif y[0]=="a" or y[1]=="b" or y[2]=="c":
+        x.append("YES")
+    else:
+        x.append("NO")
+for i in x:
+    print i
