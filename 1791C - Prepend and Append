@@ -1,0 +1,18 @@
+t= input()
+x=[]
+for i in range(t):
+    b=input()
+    n=raw_input()
+    j=-1
+    cout=0
+    for l in range(b//2):
+        if n[l]!=n[j]:
+            cout+=1
+        else:
+            break
+        j-=1
+    x.append(b-(2*cout))
+for i in x:
+    print i
+        
+        
